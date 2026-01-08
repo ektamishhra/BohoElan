@@ -1,0 +1,36 @@
+# WordPress backups
+wp-content/backups-dup-pro/
+wp-content/uploads/
+wp-content/cache/
+
+# WordPress core
+wp-admin/
+wp-includes/
+wp-config.php
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# WordPress core
+wp-admin/
+wp-includes/
+wp-config.php
+*.php
+
+# Themes (ignore parent themes)
+wp-content/themes/astra/
+
+# Plugins (ignore third-party plugins)
+wp-content/plugins/
+
+# Uploads & backups
+wp-content/uploads/
+wp-content/backups-dup-pro/
+wp-content/cache/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.dbgit add .gitignore
